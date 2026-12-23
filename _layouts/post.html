@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article>
+<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %b %Y" }}</time>
+<div class="title">
+<h1>{{ page.title | escape }}</h1>
+{% if page.art %}{% include art/{{ page.art }}.html %}{% endif %}
+</div>
+{{ content }}
+{% include hanko.html %}
+</article>
+<p><a href="{{ '/blog/' | relative_url }}">All posts</a></p>

@@ -1,0 +1,5 @@
+<ul class="list">
+{% for post in site.posts limit: include.limit %}
+<li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%-d %b %Y" }}</time><div><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></div></li>
+{% endfor %}
+</ul>

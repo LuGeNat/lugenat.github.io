@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" %}{{ site.title | escape }}{% else %}{{ page.title | escape }} | {{ site.title | escape }}{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+<script src="{{ '/theme.js' | relative_url }}"></script>
+</head>
+<body>
+<div class="sky {{ site.header }}">
+{% include stars.html %}
+<a class="gate" href="{{ '/' | relative_url }}" aria-label="Home">{% if site.header == "hakone" %}{% include hakone.html %}{% else %}{% include torii.html %}{% endif %}</a>
+</div>
+<nav class="site" aria-label="Main">
+  <a class="home" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+  {% for item in site.menu %}
+  <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.layout == "post" and item.url == "/blog/" %} aria-current="true"{% endif %}>{{ item.name | escape }}</a>
+  {% endfor %}
+  <button type="button" id="theme" hidden>{% include lantern.html %}<span>Dark</span></button>
+</nav>
+
+<main>
+{% if page.heading %}
+<div class="title page">
+<h1>{{ page.heading | escape }}</h1>
+{% if page.art %}{% include art/{{ page.art }}.html %}{% endif %}
+</div>
+{% endif %}
+{{ content }}
+</main>
+
+<footer>
+  <div class="links">
+    <a href="mailto:{{ site.email }}">Email</a>
+    {% for link in site.links %}
+    <a href="{{ link.url }}">{{ link.name | escape }}</a>
+    {% endfor %}
+  </div>
+  <div class="garden">
+  {% include garden.html %}
+  {% include night-garden.html %}
+  </div>
+</footer>
+</body>
+</html>

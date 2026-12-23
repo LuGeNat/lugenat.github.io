@@ -1,0 +1,40 @@
+# One block per paper, newest first. Copy a block to add a paper.
+#
+# type:     article (journal), inproceedings (conference) or phdthesis (thesis)
+# venue:    journal, conference or university
+# selected: true shows the paper on the front page too
+# links:    web addresses, or files you uploaded, such as /papers/my-paper.pdf
+#
+# Keep the quotation marks around titles, so that colons in them work.
+
+- title: "Title of your most recent paper"
+  type: article
+  key: lastname2026
+  authors: ["Firstname Lastname", "Anna Coauthor"]
+  venue: "Journal Name"
+  year: 2026
+  selected: true
+  links:
+    - { name: Paper, url: "#" }
+    - { name: Preprint, url: "#" }
+    - { name: Code, url: "#" }
+
+- title: "Title of a conference paper"
+  type: inproceedings
+  key: coauthor2025
+  authors: ["Anna Coauthor", "Firstname Lastname"]
+  venue: "Conference Name"
+  year: 2025
+  selected: true
+  links:
+    - { name: Paper, url: "#" }
+    - { name: Slides, url: "#" }
+
+- title: "Title of your thesis"
+  type: phdthesis
+  key: lastname2024
+  authors: ["Firstname Lastname"]
+  venue: "University Name"
+  year: 2024
+  links:
+    - { name: PDF, url: "#" }

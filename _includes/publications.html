@@ -1,0 +1,25 @@
+{% assign papers = site.data.publications | where: "type", include.type %}
+{% if papers.size > 0 %}
+<h2>{{ include.heading }}</h2>
+<ul class="list">
+{% for paper in papers %}
+<li>
+<span>{{ paper.year }}</span>
+<div>
+<h3>{{ paper.title | escape }}</h3>
+<p>{{ paper.authors | join: ", " | escape }}. <cite>{{ paper.venue | escape }}</cite>.</p>
+<div class="links">{% for link in paper.links %}<a href="{% if link.url contains '://' or link.url == '#' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.name | escape }}</a>{% endfor %}</div>
+<details>
+<summary>BibTeX</summary>
+<pre><code>@{{ include.type }}&#123;{{ paper.key }},
+  title = &#123;{{ paper.title | escape }}&#125;,
+  author = &#123;{{ paper.authors | join: " and " | escape }}&#125;,
+  {{ include.field }} = &#123;{{ paper.venue | escape }}&#125;,
+  year = &#123;{{ paper.year }}&#125;
+&#125;</code></pre>
+</details>
+</div>
+</li>
+{% endfor %}
+</ul>
+{% endif %}

@@ -1,0 +1,49 @@
+# Set your details once here. They are used on every page.
+title: Lukas Gehrke
+description: Research, publications and writing by Lukas Gehrke.
+email: lugenat@mailbox.org
+
+# Picture at the top of every page.
+# hakone: the gate in the lake with Mount Fuji. torii: the small gate on its own.
+header: hakone
+
+# Links in the footer. Delete a pair of lines to remove one.
+links:
+  - name: GitHub
+    url: https://github.com/LuGeNat
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=YIUC0m8AAAAJ&hl=de&oi=ao
+  - name: ORCID
+    url: https://orcid.org/0009-0000-7617-2990
+
+# Links in the menu.
+menu:
+  - name: About
+    url: /
+  - name: Publications
+    url: /publications/
+  - name: CV
+    url: /cv/
+  - name: Blog
+    url: /blog/
+
+# Technical settings. No need to change these.
+permalink: /blog/:title/
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
+exclude:
+  - README.md
+  - images/README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

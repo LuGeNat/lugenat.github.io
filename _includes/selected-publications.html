@@ -1,0 +1,7 @@
+<ul class="list">
+{% for paper in site.data.publications %}
+{% if paper.selected %}
+<li><span>{{ paper.year }}</span><div><h3>{{ paper.title | escape }}</h3><p><cite>{{ paper.venue | escape }}</cite></p></div></li>
+{% endif %}
+{% endfor %}
+</ul>

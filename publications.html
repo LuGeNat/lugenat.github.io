@@ -1,0 +1,15 @@
+---
+title: Publications
+heading: Publications
+art: okuma
+description: Papers, conference contributions and thesis.
+permalink: /publications/
+---
+
+{% comment %} The papers themselves are in _data/publications.yml {% endcomment %}
+
+{% include publications.html type="article" heading="Journal articles" field="journal" %}
+
+{% include publications.html type="inproceedings" heading="Conference papers" field="booktitle" %}
+
+{% include publications.html type="phdthesis" heading="Thesis" field="school" %}
