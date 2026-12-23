@@ -14,7 +14,7 @@ What comes with the working part is that you have an office place. This place is
 
 That's the same for me. What adds up to that is the location of that office. For me it is Garching Forschungszentrum, the big research campus of Technical University of Munich, half an hour outside of Munich city centre to the North, by car or subway. The campus is outside of Munich entirely, close to the town of Garching.
 
-While having my own office workplace that I share with one person is nice, I am more and more feeling that I am missing something. This is where the _student side_ of my position comes in. In part, I am still a student. And as a student I have to read. I have to dig in deeply into certain matters. I have focus. I have to move my chair all the way to the edge of the table and sit straight. I have to have an empty desk. I have to put earplugs into my ears.
+While having my own office workplace that I share with one person is nice, I am more and more feeling that I am missing something. This is where the _student side_ of my position comes in. In part, I am still a student. And as a student I have to read. I have to dig in deeply into certain matters. I have to focus. I have to move my chair all the way to the edge of the table and sit straight. I have to have an empty desk. I have to put earplugs into my ears.
 
 Well, where is that going?
 
