@@ -24,9 +24,9 @@ Nach dem Essen musste der Rest Stollen dran glauben und wir fingen an, Kakerlake
 
 Wir beendeten diesen sehr spaßigen Nachmittag mit der neusten Folge "Konbini-Confessions" auf dem ziemlich alten Wohnheims-Fernseher und einem gemeinsamen Spaziergang in Richtung Zuhause von Haruto. Danach waren wir alle sehr müde.
 
-<img src="/assets/images/2022-12-26_christmas/risotto.jpeg" alt="" width="600"/>
+![](/images/2022-12-26_christmas/risotto.jpeg)
 
-<img src="/assets/images/2022-12-26_christmas/gokiburi.jpeg" alt="" width="600"/>
+![](/images/2022-12-26_christmas/gokiburi.jpeg)
 
 ## Ausflug an Heiligabend
 
@@ -34,17 +34,17 @@ Mit Gabriel war ich am Heiligabend für das Mori-Arts-Museum in Roppongi verabre
 Mir gefiel die Ausstellung. Vor allem die Fotos von Miyako Ishiuchi und Osamu Matsuda haben mich berührt.
 Außerdem war die Installation von SIDE CORE & EVERYDAY HOLIDAY SQUAD einfach der Hammer. Die für mich als Ausländer faszinierenden, manchmal absurd erscheinenden Nachtbeleuchtungen von japanischen Baustellen wurden hier verwendet. Ich denke das Bild spricht für sich.
 
-<img src="/assets/images/2022-12-26_christmas/photos.jpeg" alt="" width="600"/>
+![](/images/2022-12-26_christmas/photos.jpeg)
 
-<img src="/assets/images/2022-12-26_christmas/installation.jpeg" alt="" width="600"/>
+![](/images/2022-12-26_christmas/installation.jpeg)
 
 Nach der Ausstellung gingen wir auf das Dach des Towers. Auf über 200 Metern kann man um die Helikopter-Plattform herum gehen und die Aussicht über Tokio genießen. Das war der Wahnsinn. Dadurch, dass man unter freiem Himmel ist, nochmal etwas ganz anderes als z.B. das Rathaus von Tokio. Und wir hatten super Wetter und sehr klare Sicht. Brrrrr war es aber kalt dort! Wir hatten nämlich unsere Jacken in einem Schließfach beim Eingang der Ausstellung gelassen.
 
-<img src="/assets/images/2022-12-26_christmas/view-nw.jpeg" alt="" width="600"/>
+![](/images/2022-12-26_christmas/view-nw.jpeg)
 
-<img src="/assets/images/2022-12-26_christmas/view-ne.jpeg" alt="" width="600"/>
+![](/images/2022-12-26_christmas/view-ne.jpeg)
 
-<img src="/assets/images/2022-12-26_christmas/view-fuji.jpeg" alt="" width="600"/>
+![](/images/2022-12-26_christmas/view-fuji.jpeg)
 
 Abends gingen Gabriel und ich noch mit Haruto in unser Lieblings-Izakaya, um den Tag ausklingen zu lassen. Danach trafen wir noch, wie oben beschrieben, zahlreiche andere Leute aus dem Wohnheim im Essensbereich.
 
@@ -52,9 +52,9 @@ Abends gingen Gabriel und ich noch mit Haruto in unser Lieblings-Izakaya, um den
 
 Was mich auch in Weihnachtsstimmung gebracht hat, war die Weihnachtsdekoration und -beleuchtung (イルミネーション) überall. Zwar ist Weihnachten hier kein offizieller Feiertag. Aber dennoch wird es hier als Ereignis zelebriert. Natürlich auch viel um das Ausgehen und letztlich den Konsum anzuregen - da sehe ich aber mal drüber hinweg.
 
-<img src="/assets/images/2022-12-26_christmas/irumi-haraj.jpeg" alt="" width="600"/>
+![](/images/2022-12-26_christmas/irumi-haraj.jpeg)
 
-<img src="/assets/images/2022-12-26_christmas/irumi-rop.jpeg" alt="" width="600"/>
+![](/images/2022-12-26_christmas/irumi-rop.jpeg)
 
 Wenn alleine, dann habe ich auch viel Musik gehört:
 

@@ -12,43 +12,43 @@ So erlebe ich Japan also viel in der Dunkelheit. Dass das keineswegs schlecht is
 
 Die Mondfinsternis über Ikebukuro von unserem Dach aus:
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/blood_moon.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/blood_moon.jpeg)
 
 Ein Weg bei einem _Akiya_ in der Nähe meines Wohnheims:
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/dark_way.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/dark_way.jpeg)
 
 Der Fuji. Von unserem Dach und vom _Parco_ in Shibuya:
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/fuji_from_our_roof.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/fuji_from_our_roof.jpeg)
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/fuji_sunset.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/fuji_sunset.jpeg)
 
 Das Hotel aus _Lost in Translation_:
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/lost_in_translation_hotel.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/lost_in_translation_hotel.jpeg)
 
 Mehr Shinjuku Metropolis bei Nacht:
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/dark_office_shinjuku.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/dark_office_shinjuku.jpeg)
 
 Ein kleiner Stand in Kamakura, der auf einem Schreingelände Abends Süßigkeiten verkauft hat:
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/candy_seller.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/candy_seller.jpeg)
 
 Beim gleichen Schrein einer der Füchse:
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/fox.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/fox.jpeg)
 
 Das sah einfach sehr gemütlich aus:
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/cozy_house.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/cozy_house.jpeg)
 
 Bei einem Nachtspaziergang ein Park und diese irren Bäume, die wie die Haare von Manga-Charakteren aussehen.
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/dark_park.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/dark_park.jpeg)
 
-<img src="/assets/images/2022-11-27_darkness_yet_light/fancy_tree.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_darkness_yet_light/fancy_tree.jpeg)
 
 Ich mag es sehr gerne, Abends Spaziergänge durch die Straßen zu machen. Bei jedem Spaziergang findet man etwas Neues. Meistens gehe ich mit Gabriel aus dem Wohnheim und wir tauschen uns über unsere neusten Japan-Eindrücke und -Erfahrungen aus.
 

@@ -23,21 +23,21 @@ Warum erzähle ich das überhaupt? Wenn ich mal irgendwann mehr Zeit und Muße h
 Wie gruseling wäre die Vorstellung denn, dass diese blinkenden eckigen Dinger in der Nacht von Halloween plötzlich alle zum Leben erwachen würden. Sie wären überall. Muhahaha! --- Nicht gruselig? Na gut, dann halt nicht..
 Tatsächlich wurden [Kostüme dieser Art bereits in Japan verkauft](https://www.nytimes.com/2007/10/20/world/asia/20japan.html), jedoch zu einem anderen Zweck.
 
-<img src="/assets/images/2022-10-30_vending-machines/vm-coffee.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vm-coffee.jpeg)
 
-<img src="/assets/images/2022-10-30_vending-machines/vm-modern.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vm-modern.jpeg)
 
-<img src="/assets/images/2022-10-30_vending-machines/vm-newspaper.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vm-newspaper.jpeg)
 
-<img src="/assets/images/2022-10-30_vending-machines/vm-yakult.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vm-yakult.jpeg)
 
-<img src="/assets/images/2022-10-30_vending-machines/vms-crew.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vms-crew.jpeg)
 
-<img src="/assets/images/2022-10-30_vending-machines/vms-nature.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vms-nature.jpeg)
 
-<img src="/assets/images/2022-10-30_vending-machines/vms-park.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vms-park.jpeg)
 
-<img src="/assets/images/2022-10-30_vending-machines/vms-soup.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vms-soup.jpeg)
 
 ## UPDATES
 
@@ -54,21 +54,21 @@ https://japantoday.com/category/picture-of-the-day/no-customers
 Ich stolpere immer wieder über neue interessante Automaten:
 
 "Scheinheilig" in Asakusa:
-<img src="/assets/images/2022-10-30_vending-machines/vm-holy.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vm-holy.jpeg)
 
 Geschlossen in Kamakura:
-<img src="/assets/images/2022-10-30_vending-machines/vm-closed.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vm-closed.jpeg)
 
 Spielzeuge in einem Metro-Bahnhof:
-<img src="/assets/images/2022-10-30_vending-machines/vm-toys.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vm-toys.jpeg)
 
 Danke an meinen Nachbar Oscar für diese tollen Exemplare:
 
 Mhmm, frische Sahne:
-<img src="/assets/images/2022-10-30_vending-machines/vm-oscar-cream.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vm-oscar-cream.jpeg)
 
 _Pika-Pika_!!
-<img src="/assets/images/2022-10-30_vending-machines/vm-oscar-pika.jpeg" alt="" width="600"/>
+![](/images/2022-10-30_vending-machines/vm-oscar-pika.jpeg)
 
 
 

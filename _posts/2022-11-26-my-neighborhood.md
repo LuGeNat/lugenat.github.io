@@ -11,7 +11,7 @@ excerpt_separator: <!--more-->
 Schon seit einigen Jahren wohne ich in der Großstadt und nicht mehr im kleinen Dorf in Norddeutschland. Daher bin ich es schon gewohnt, dass in der Stadt alles und alle ein bisschen enger beieinander sind. Doch hier in Japan lerne ich eine ganz neue Dimension davon kennen.
 Darüber und über andere Dinge, die mir beim Spazieren durch mein Viertel auffallen, soll es hier gehen. So wie die Katzen, denen ich immer wieder begegne.
 
-<img src="/assets/images/2022-11-27_my_area/cat.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/cat.jpeg)
 
 ## Meine Nachbarschaft
 
@@ -22,15 +22,15 @@ Dieses Gebiet ist von kleineren Apartmenthäusern und Einfamilienhäusern geprä
 
 Eine erste Sache, die mir hier schnell aufgefallen ist: Viele der Straßen in meiner Nachbarschaft grenzen unmittelbar an die Häuser an. Es gibt manchmal nur eine Markierung an den Rändern der Straße, um den Autos anzuzeigen, wo für sie Schluss ist. Jenseits der Markierung ist dann maximal Platz für eine Person, bis Eingänge, Hausfassaden oder Zäune kommen. So ergibt es sich also, dass Passanten und Fahrräder auch die Straße nutzen. Erst wenn ein Auto kommt, wird möglichst nah an die Häuser ausgewichen. Ebenso weichen die Autos möglichst weit auf die andere Fahrbahn aus. Ich finde, dass das so sehr gut klappt. Vor allem, weil hier meistens nicht sehr viele Autos unterwegs sind. Manchmal sind dann aber die omnipräsenten Strommasten der Oberlandleitungen im Weg, die ebenfalls oft auf dem kleinen Rand zwischen Fahrbahn und Häusern stehen. 
 
-<img src="/assets/images/2022-11-27_my_area/typical_street.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/typical_street.jpeg)
 
 ## Adé zugeparkte Straßen.
 
 Was ich zu den Straßen aber sagen muss: Sie sind nicht zugeparkt von Autos, wie ich es aus meiner Heimatstadt in Deutschland kenne. Herrlich!! Dort sind eigentlich dauerhaft mindestens 90% der Parkplätze belegt. Auch an regenerischen Tagen. In vielen Straßen ragen lange Autos weit auf den Bürgersteig über, wenn es Straßen sind, in denen die Autos orthogonal zum Bürgersteig parken. Vor allem sogenannte Kombis mit ihrem langen Kofferraum, nach dem SUV wahrscheinlich das zweitbeliebteste Auto der Deutschen. Ich vermisse die ganzen Autos üüüberhaupt nicht. Hier werden die Autos auf den Grundstücken geparkt. Aufgrund des Platzmangels grenzt das oft an Kunst. Zur Beifahrerseite sind bei geparkten Autos zum Teil nur wenige Zentimeter Abstand zur nächsten Wand übrig. Wirkliche Parkplätze sind eigentlich immer in privater Hand und haben hohe Parkgebühren. Kontrolliert wird nicht durch Personal, sondern durch Wegfahrsperren auf dem Boden auf jedem einzelnen Parkplatz. Erstaunlich oft sehe ich hier die _G-Klasse_ auf irgendwelche Parkplätze gequetscht.
 
-<img src="/assets/images/2022-11-27_my_area/parking.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/parking.jpeg)
 
-<img src="/assets/images/2022-11-27_my_area/parking_expensive.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/parking_expensive.jpeg)
 
 Was ich hier auch schöner finde beim Laufen durch die Straßen: 
 - Keine Mülltonnen versperren die Straßen. Es werden Säcke spät Abendes herausgestellt und diese früh Morgens von der Müllabfuhr eingesammelt.
@@ -38,13 +38,13 @@ Was ich hier auch schöner finde beim Laufen durch die Straßen:
 
 Aber - Folgendes werde ich nicht vermissen: Meine "Hürden" beim Laufen. Viele Fußgängerwege und Bürgersteige sind so derart mit Stahlbügeln gegen schnelle Fahrräder und Autos vollgestellt, dass ich manchmal regelrecht Slalom laufen muss. Das Drüberspringen lasse ich lieber, auch wenn ich beim Joggen oft geneigt bin. Wo ich jetzt schon beim Joggen gelandet bin: Es ist so schön, dass es hier oft öffentliche Toiletten und Trinkwasserspender gibt. Ein Traum für längere Joggingrunden. In folgendem Beispielbild haben sich die Hürden sogar zu einer Gruppe zusammengetan, um für eine ganze Fläche das Befahren und Parken unmöglich zu machen. Absurd.
 
-<img src="/assets/images/2022-11-27_my_area/my_enemies_the_bows.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/my_enemies_the_bows.jpeg)
 
 ## Holz, Beton, Holz unter Plastik, totes Holz und lebendes Holz
 
 Nun ein paar Worte zu den Häusern. Ich bin total fasziniert von den Häusern in Japan und ich glaube ich muss dazu noch mal einen eigenen Artikel machen. Vor allem zu der Thematik von _Akiya_ - verlassenen Häusern, die weder abgerissen noch einem Eigentümer zugeordnet werden können. [Dieser Artikel](https://blog.gaijinpot.com/buy-abandoned-house-in-japan/) macht die Aussage, dass es über 8 Millionen (!) solcher Häuser in Japan gibt.
 
-<img src="/assets/images/2022-11-27_my_area/akiya.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/akiya.jpeg)
 
 Aber hier soll es ja erstmal um Beobachtungen aus meiner Nachbarschaft gehen. Grundsätzlich sehe ich in da drei Arten von Häusern in drei ungefähren Altersklassen:
 - Einfamilienhäuser mit kleinem Grundstück. Selten auch mit Gartenbereich
@@ -59,32 +59,32 @@ Die Altersklassen:
 
 Bevor ich hier pseudowissenschaftliche Modelle über den Städtebau in Tokio entwickle - ich will sagen, dass ich vor allem die alten Häuser sehr faszinierend finde. Manche davon sind in sehr gutem Zustand und ich würde wirklich gerne wissen, wie es darin aussieht. Und dann sind manche auch verlassen und total überwuchert mit Pflanzen. In Kombination mit der Tatsache, dass die Häuser hier dicht an dicht stehen, ein unheimlich starker Eindruck. Da steht dann manchmal ein halb eingstürztes Holzhaus mit 10m hohem Bambus direkt neben einem hübschen modernen Einfamilienhaus.
 
-<img src="/assets/images/2022-11-27_my_area/old_house_one.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/old_house_one.jpeg)
 
-<img src="/assets/images/2022-11-27_my_area/old_house_two.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/old_house_two.jpeg)
 
-<img src="/assets/images/2022-11-27_my_area/old_house_three.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/old_house_three.jpeg)
 
 Manchmal sind es auch die etwa mittel-alten Häuser, die nicht mehr mit Holzfassade verkleidet sind, die verlassen sind oder sehr alt aussehen. Auch die angesprochenen Kombinationen aus Geschäft und Wohnung finde ich sehr interessant.
 
-<img src="/assets/images/2022-11-27_my_area/shop_one.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/shop_one.jpeg)
 
-<img src="/assets/images/2022-11-27_my_area/shop_two.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/shop_two.jpeg)
 
-<img src="/assets/images/2022-11-27_my_area/shop_three.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/shop_three.jpeg)
 
 Die neueren Häuser sind ab und zu wirkliche Schmuckstücke, bei denen die Architekten einen Preis verdient haben. Vor allem die Holzbretter, die als Sichtschutz an die Fassaden angebracht werden, gefallen mir sehr gut.
 
-<img src="/assets/images/2022-11-27_my_area/beautiful_modern_house.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/beautiful_modern_house.jpeg)
 
 Was mir von außen nicht so gefällt, sind viele der anderen moderneren Häuser. Oft sind die Fassaden um die Holzgerüste herum aus Kacheln oder sogar aus Plastik. Das will mir einfach nicht wohnlich erscheinen. Es ist eben ganz anders, als das was ich kenne. Vielleicht muss ich mich einfach noch daran gewöhnen. Ich hoffe, es fühlt sich kein Japaner davon gekränkt.
 Auch in den Apartmenthäusern in meiner Gegend, die hier meistens mindestens zwei Etagen mit je 3-5 Apartmens haben, kann ich mir persönlich nicht so richtig Gemütlichkeit vorstellen. Die kleineren Apartments erscheinen mir von außen wegen der Metalltüren und der vielen Messinstrumente manchmal wie Lagerräume und müssen wirklich sehr klein sein.
 
-<img src="/assets/images/2022-11-27_my_area/apartments.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/apartments.jpeg)
 
-<img src="/assets/images/2022-11-27_my_area/apartments_two.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/apartments_two.jpeg)
 
-<img src="/assets/images/2022-11-27_my_area/small_houses.jpeg" alt="" width="600"/>
+![](/images/2022-11-27_my_area/small_houses.jpeg)
 
 Es ist so: Wenn ich Häuser und Wohnungen sehe, stelle ich mir oft automatisch vor, wie es wäre, wenn ich darin wohnen würde. Ich glaube, dass daher diese Eindrücke kommen und ich manche Häuser sehr mag und andere nicht. Meine Vorstellung davon, in welchem Haus ich es mir gemütlich vorstelle, bestimmt, welches Haus ich gut finde. Kann sehr gut sein, dass ich mich da auch ordentlich täusche und ich überrascht wäre, wie gemütlich einige der Häuser oder der kleinen Apartments von innen eingerichtet sind.
 

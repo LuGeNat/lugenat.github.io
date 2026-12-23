@@ -12,7 +12,7 @@ Mittlerweile bin ich wieder in Deutschland. Während der letzten Tage in Japan h
 Diese ist nun fertig und ich möchte sie euch nicht vorenthalten. Yuki ist selbst vor so schwierigen (und komischen) Ausdrücken wie "feddich midde Welt" nicht zurückgeschreckt.
 Und auch die Tatsache, dass ich so oft "erstmal" benutze, hat ihn nicht davon abgehalten, meinen gesamten ersten Blog-Eintrag zu übersetzen. Danke für deine Mühe, Yuki! Ich freue mich darauf, wenn wir uns wiedersehen.
 
-<img src="/assets/images/2022-12-14_kawanori/yuki_and_lukas.jpeg" alt="" width="600"/>
+![](/images/2022-12-14_kawanori/yuki_and_lukas.jpeg)
 
 ## 日本での留学のはじまり
 
@@ -24,13 +24,13 @@ Und auch die Tatsache, dass ich so oft "erstmal" benutze, hat ihn nicht davon ab
 まとめるなら、ポケットモンスター・ダイアモンドのエンドロールにはじまって、『羊をめぐる冒険』の孤独で一貫した喪失感を抱える主人公にいたるまで、そこにはどこか魅惑的なものがありました。その魅惑は抗うことができないほど強いものだったのです。
 11月27日追記。もともとは、日本が積極的にポップカルチャーを海外の市場に押し出していることが始まりでしょう。いわゆるクール・ジャパンです。
 
-<img src="/assets/images/22-09-27_murakami.jpeg" alt="In der Haruki Murakami-Bibliothek auf dem Waseda-Campus habe ich die Ausgabe von Wilde Schafsjagd gesehen, die ich auch habe." width="600"/>
+![In der Haruki Murakami-Bibliothek auf dem Waseda-Campus habe ich die Ausgabe von Wilde Schafsjagd gesehen, die ich auch habe.](/images/22-09-27_murakami.jpeg)
 
 ## ここで何をするか
 
 まずは早稲田大学で修士課程の「コンピューター・サイエンス」を勉強します。僕の学術指導の先生のもとで暗号化情報やブロックチェーンの講義を受講したり、その方の研究ゼミに参加したりします。それに加えて、大学の日本語の授業を取ることができればいいなと思っています。これはけっこう人気の授業なんですが、明日にその授業がとれたかどうかわかります。そのほかにも、「上級ドイツ語教師アシスタント」の仕事を得ました。政治学の教授によるそのドイツ語の授業で、僕は生徒をうけもって彼らの宿題を添削します。それに加えて2つの奨学金にも申し込んだんですが、残念ながら今のところ音沙汰なしです。そのうちのひとつには補欠もあるので淡い期待をしています。もう片方はちょうど明日決まります。「緊張するなあ…。」僕の寮は東京都の練馬区にあります。渋谷や新宿、秋葉原のような、賑わっている都市の中心部からはやや外れていますが、副都心線があるのでアクセスは良いです。
 
-<img src="/assets/images/22-09-21_fuji.jpeg" alt="Mt. Fuji empfängt mich in Japan, das ansonsten vollständig von Wolken bedeckt ist." width="600"/>
+![Mt. Fuji empfängt mich in Japan, das ansonsten vollständig von Wolken bedeckt ist.](/images/22-09-21_fuji.jpeg)
 
 ## たどり着きました
 
@@ -38,9 +38,9 @@ Und auch die Tatsache, dass ich so oft "erstmal" benutze, hat ihn nicht davon ab
 いくつもの感染拡大防止特別書類によって「入国手続き」は潤滑に進みました（ちなみに学生ビザです）。僕は日本のコロナアプリで必要な手続きを済ませていましたが、出口をでてすぐのところにはたくさんのスタッフが待ち構えていて、アプリの認証を提示する窓口まで、やってきた乗客をすぐに案内しました。そしてきれいな青の紙切れを受け取ります。とっても可愛かったのは、そのあとの手荷物受取場にいた小さなビーグル犬で、禁止された食品がないか荷物を嗅ぎまわっていました。この犬はとっても落ち着きがなくて、手荷物の待ち時間を楽しませてくれました。僕の乗っていた飛行機がこの時間帯に到着していた唯一の便でした。荷物をもってついに入国を果たした僕は、まずはセブン・イレブンに行ってATMで5万円をおろしました。それも高い交換レートで。
 大きな満足感をまず僕は抱きました。というのも僕はこの5年前にも日本に来ていたので羽田空港のターミナルを知っていたし、スマホのインターネットが使えない状態でも、どの路線を使ったらいいか、いわゆるICカードを利用した公共機関がどのように機能しているかをわかっていました。それに僕は、寮のところまでのおよそ30キロの東京の旅のあいだ、ぜんぜん気を張ることなくいられると確信していました。
 
-<img src="/assets/images/22-09-21_japan_profi.jpeg" alt="Alles ein Klacks für einen Japan-Profi wie mich." width="600"/>
+![Alles ein Klacks für einen Japan-Profi wie mich.](/images/22-09-21_japan_profi.jpeg)
 
-<img src="/assets/images/22-09-21_vending.jpeg" alt="Oh yes, von den überall stehenden Automaten lasse ich mich gerne empfangen. Ich werde eines Tages nochmal einen Eintrag über kuriose Automaten machen. Manche machen einem sogar Instant-Suppen." width="600"/>
+![Oh yes, von den überall stehenden Automaten lasse ich mich gerne empfangen. Ich werde eines Tages nochmal einen Eintrag über kuriose Automaten machen. Manche machen einem sogar Instant-Suppen.](/images/22-09-21_vending.jpeg)
 
 えっと、まったく気楽にというのは、なにしろ45キロくらいの荷物があったのでやっぱり違ったかもしれません（笑）。二度の乗り換えに、必ずしも設置してあるわけではないエスカレーターに、24度の高温多湿に、うん、やっぱり簡単とは言えませんでした。それに、午前中なのに電車の中はじつに混んでいたし。終点の駅に着くと、僕の寮のある小竹町という町の真ん中でさらなる試練を迎えました。複雑な地下鉄の駅からいくつものエスカレーターを通って外に出ると、もうどの出口に僕がいるのかさっぱりわからなくなりました。駅の中で、自分のいる場所と向かっている方向を完全に見失ってしまったんです。しかもドイツにいるときに駅から寮までの道のりのスクリーンショットさえ用意していたのに（笑）。その時は写真を見てもさっぱり理解できなくて、再び場所がわかるまでに結構時間がかかりました。間違いなく僕はそこの住民の目に面白く映ったと思います。大量の荷物を携えながら、近所の周りをうろうろ歩きまわっている外国人って。
 
@@ -48,8 +48,8 @@ Und auch die Tatsache, dass ich so oft "erstmal" benutze, hat ihn nicht davon ab
 
 最後に、僕が自室にいて一番初めにちょっと驚いたのが、部屋が僕の想像よりずっと古かったことです。それでも状態は悪くないってことや、必要な要素はそろっているし、まあいいじゃないかってことに気付くまでに、いくぶん時間がかかりました。いずれにせよその時には、荷物を広げようとか整理しようとかっていう気力はまったくありませんでした。布団を敷くなんて言わずもがなです。僕ができたのはただタオルを探し出してとりあえずシャワーを浴びたくらいです。その際に僕は、もちろん頭をぶつけました。共用シャワーの一部では天井の高さが185センチくらいしかなかったからです。シャワーの後はとりあえず、必見のあの「コンビニ」まで出かけました。嬉しいことに日本のどこの街角にもあるんです。最寄りはセブン・イレブン。週7日24時間営業で寮から徒歩1分です。たとえば、もし日曜の夜中の1時半にどうしてもおにぎり（一種のライスボールで中身はいろいろ）とちょっとしたお菓子が食べたくなったら———徒歩１分のコンビニに行くだけで解決です。これはもうやばい。
 
-<img src="/assets/images/22-09-21_kiez.jpeg" alt="Mein Wohnheim. Am Ende der Straße der 'Konbini'. Die Gegend ist sehr vorstädtisch geprägt. Das meiste sind Einfamilienhäuser. Ich fühle mich sehr wohl." width="600"/>
+![Mein Wohnheim. Am Ende der Straße der 'Konbini'. Die Gegend ist sehr vorstädtisch geprägt. Das meiste sind Einfamilienhäuser. Ich fühle mich sehr wohl.](/images/22-09-21_kiez.jpeg)
 
-<img src="/assets/images/22-09-21_train.jpeg" alt="Ich mag Züge." width="600"/>
+![Ich mag Züge.](/images/22-09-21_train.jpeg)
 
 コンビニ飯で軽く腹ごしらえをして、コンビニで売られている調理済みのものがどれも2～5ユーロで買えてしまう（繰りかえしだけど、しかも24時間）ことに驚いてから、僕の部屋に戻って荷ほどきと整理に取りかかりました。そのあと第一回目の簡単な近所の散歩をして、20時前には疲れを感じてベッドに入って寝ました。

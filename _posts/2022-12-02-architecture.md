@@ -19,27 +19,27 @@ Im Wesentlichen ist mir eine Sache aufgefallen:
 Ich muss zudem sagen, dass mir das Niveau für Design bei neueren Gebäuden sehr hoch erscheint. Vielfach war ich einfach nur beeindruckt davon, wie gut Gebäude, umliegende Flächen und Räume aussehen.
 Ansonsten kann ich hier gar nicht viel über die Architektur schreiben, da ich ja kein Profi bin. Deshalb lasse ich ein paar meiner Lieblings-Bilder für sich selbst sprechen:
 
-<img src="/assets/images/2022-12-02_architecture/bamboo.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/bamboo.jpeg)
 
-<img src="/assets/images/2022-12-02_architecture/wood.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/wood.jpeg)
 
-<img src="/assets/images/2022-12-02_architecture/omote.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/omote.jpeg)
 
-<img src="/assets/images/2022-12-02_architecture/omote2.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/omote2.jpeg)
 
-<img src="/assets/images/2022-12-02_architecture/park.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/park.jpeg)
 
-<img src="/assets/images/2022-12-02_architecture/skys.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/skys.jpeg)
 
-<img src="/assets/images/2022-12-02_architecture/house.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/house.jpeg)
 
 Was mir aber immer wieder aufgefallen ist - das Stadtbild ist nie wirklich einheitlich. Vermutlich auch durch diese hohe Freiheit ist gerade in kommerziellen Vierteln alles möglich. Interessanterweise findet man auch selbst in so modernen Vierteln voller Shops und Boutiquen immer noch Freiflächen oder uralte und heruntergekommene Wohnhäuser mit wucherndem Bambus. Auch irritiert es mich etwas, dass Häuser ohne Garten entlang der Straße so gut wie nie direkt verbunden sind. So ist es z.B. in meiner Straße in Leipzig der Fall. In Tokio sehe ich dagegen oft nur einen kleinen düsteren Spalt zwischen zwei Häusern. Ist das nicht Platzverschwendung, wo es schon so wenig Platz gibt?
 Egal, mich fasziniert das Stadtbild von Tokio trotz all dieser Eigenheiten. Oder vielleicht auch gerade deswegen?
 
-<img src="/assets/images/2022-12-02_architecture/akiya.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/akiya.jpeg)
 
-<img src="/assets/images/2022-12-02_architecture/spalt.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/spalt.jpeg)
 
-<img src="/assets/images/2022-12-02_architecture/strasse.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/strasse.jpeg)
 
-<img src="/assets/images/2022-12-02_architecture/sunset.jpeg" alt="" width="600"/>
+![](/images/2022-12-02_architecture/sunset.jpeg)
