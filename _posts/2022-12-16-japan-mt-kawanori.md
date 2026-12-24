@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: de
 title: Wanderung auf den Mount Kawanori
 categories:
   - Thoughts

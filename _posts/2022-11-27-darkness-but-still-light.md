@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: de
 title: Ständig dunkel und doch hell
 categories:
   - Thoughts

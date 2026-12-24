@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: de
 title: Städtebau und Architektur von Tokio (updated)
 categories:
   - Thoughts

@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: de
 title: Mori, Risotto, Solomun - Weihnachtsgrüße aus Japan
 categories:
   - Thoughts

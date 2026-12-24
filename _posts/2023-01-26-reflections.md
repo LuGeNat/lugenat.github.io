@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: de
 title: Reflexionen - Reflektieren (updated)
 categories:
   - Thoughts

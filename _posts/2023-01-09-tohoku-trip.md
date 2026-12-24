@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: de
 title: Tohoku-Trip mit dem Rail-Pass - Teil 1
 categories:
   - Thoughts

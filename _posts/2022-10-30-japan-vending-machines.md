@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: de
 title: Convenience Country - Automaten überall
 categories:
   - Thoughts

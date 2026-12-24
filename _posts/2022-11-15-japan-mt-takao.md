@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: de
 title: Tagesausflug zum Mount Takao
 categories:
   - Thoughts

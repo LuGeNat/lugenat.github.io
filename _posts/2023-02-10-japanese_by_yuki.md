@@ -1,5 +1,6 @@
 ---
 layout: post
+lang: de
 title: Japanische Übersetzung von Yuki - 次に日本語で
 categories:
   - Thoughts

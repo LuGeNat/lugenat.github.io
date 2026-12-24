@@ -110,6 +110,7 @@ code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .9em; }
 blockquote { margin: 1.75rem 0; padding-left: 1.25rem; border-left: 2px solid; }
 article h2 { margin-top: 2.5rem; }
 article time { display: block; margin-bottom: .5rem; }
+article p, article li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 footer { margin-top: 5rem; }
 
 @media (max-width: 34rem) {
